@@ -1,116 +1,70 @@
-# Hi, I'm Jermaine Faltine 👋
+# Jermaine Faltine
 
-### Systems Engineer III | Cybersecurity | Network Security | Infrastructure Engineering
+### Systems Engineer III · Cybersecurity · Infrastructure & Network Security
 
-I'm an IT professional specializing in systems administration, infrastructure management, network security, and cybersecurity operations.
+I’m a systems engineer who builds hands-on labs to explore how infrastructure is administered, hardened, and monitored. This portfolio brings together practical work in vulnerability management, identity and Windows infrastructure, cloud security monitoring, and GitHub workflows.
 
-My experience includes troubleshooting complex infrastructure issues, administering Windows and cloud environments, managing endpoint security solutions, and implementing secure network configurations.
-
-I enjoy building hands-on labs that bridge the gap between theoretical cybersecurity knowledge and real-world infrastructure engineering.
-
-🎯 **My focus:** Designing, securing, automating, and monitoring reliable IT infrastructure.
+**Portfolio:** [GitHub profile](https://github.com/GeneralJey) · [LinkedIn](https://www.linkedin.com/in/jermaine-faltine/)
 
 ---
 
-## 🛡️ Technical Skills
+## Portfolio at a glance
 
-| Area | Technologies & Skills |
-|---|---|
-| **Systems Administration** | Windows Server, Active Directory, Group Policy, DNS, DHCP, PowerShell |
-| **Networking & Firewalls** | UniFi, OPNsense, pfSense, VLANs, VPNs, routing, firewall policies |
-| **Cloud & Identity** | Microsoft Azure, Microsoft Entra ID, Microsoft 365, Intune |
-| **Cybersecurity** | Vulnerability management, endpoint security, SIEM, access control, network segmentation |
-| **Virtualization** | Proxmox VE, VMware, Hyper-V |
-| **Security Monitoring** | Microsoft Sentinel, Nessus, Windows Event Logs |
-| **Infrastructure Operations** | Backup and recovery, troubleshooting, system hardening, technical documentation |
+| Skill area | Repository | What you’ll find |
+|---|---|---|
+| **Portfolio hub** | [GeneralJey](https://github.com/GeneralJey/GeneralJey) | This overview of projects and supporting evidence |
+| **Vulnerability management** | [Vulnerability-Management-Nessus](https://github.com/GeneralJey/Vulnerability-Management-Nessus) | Credentialed and noncredentialed scans, selected Windows remediations, and follow-up verification |
+| **Identity & Windows infrastructure** | [Active-Directory-Adding-New-Users](https://github.com/GeneralJey/Active-Directory-Adding-New-Users) | Active Directory user administration and a Windows Server 2022 infrastructure lab |
+| **Security operations & cloud monitoring** | [Azure_Sentinel-](https://github.com/GeneralJey/Azure_Sentinel-) | Windows authentication event processing, Azure log ingestion, and Sentinel visualization |
+| **GitHub workflow & documentation** | [introduction-to-github](https://github.com/GeneralJey/introduction-to-github) | GitHub Skills course materials covering branches, commits, pull requests, and a profile README |
 
----
+## Projects by cybersecurity skill
 
-## 🚀 Featured Cybersecurity Projects
+### Vulnerability management
 
-### 🔎 Microsoft Sentinel — Security Monitoring & Threat Visualization
+**[Nessus vulnerability assessment and remediation lab →](https://github.com/GeneralJey/Vulnerability-Management-Nessus)**  
+A Windows 10 virtual machine in VMware Workstation was assessed with Nessus Essentials.
 
-**Technologies:** Microsoft Azure, Microsoft Sentinel, Log Analytics, PowerShell
+- Ran both credentialed and noncredentialed scans to compare assessment visibility.
+- Documented selected findings and actions, including Windows updates, removal of unsupported Internet Explorer, WinVerifyTrust registry configuration for CVE-2013-3900, and SMBv1 hardening.
+- Performed a follow-up scan; the README reports that the findings addressed in the exercise were resolved.
+- **Evidence note:** Screenshots of the follow-up scan were not retained, and the report does not claim every original finding was resolved.
 
-Built an Azure-based security monitoring lab to analyze Windows authentication events and visualize geographic patterns associated with attempted RDP attacks.
+### Identity and Windows infrastructure
 
-**Project highlights:**
-- Deployed a Windows virtual machine in Microsoft Azure.
-- Configured log collection and a Log Analytics workspace.
-- Used PowerShell and IP geolocation data to enrich security events.
-- Built a Microsoft Sentinel workbook to visualize observed activity.
+**[Active Directory and Windows Server 2022 lab →](https://github.com/GeneralJey/Active-Directory-Adding-New-Users)**  
+A completed, decommissioned domain lab focused on identity administration and supporting services.
 
-🔗 [View Microsoft Sentinel Project](https://github.com/GeneralJey/Azure_Sentinel-)
+- The six retained original screenshots document the Active Directory Users and Computers user-creation workflow.
+- The project also documents PowerShell account exercises and lab work with DNS, DHCP, file services, NTFS permissions, storage quotas, and NAT/PAT.
+- **Evidence note:** Additional interface illustrations are labeled as recreations; they are not original screenshots or independent proof of historical configuration.
 
-### 🔐 Vulnerability Management with Nessus
+### Security operations and cloud monitoring
 
-**Technologies:** Nessus Essentials, Windows 10, VMware, PowerShell
+**[Microsoft Sentinel RDP monitoring lab →](https://github.com/GeneralJey/Azure_Sentinel-)**  
+A temporary Azure lab that transformed Windows authentication events into searchable and visualized security data.
 
-Conducted vulnerability assessments against lab systems and documented security findings and remediation activities.
+- Used PowerShell to process events and enrich source IP data with approximate geolocation.
+- Configured custom log ingestion and field extraction in Azure Log Analytics.
+- Queried the resulting data and created a Microsoft Sentinel workbook to visualize observed activity.
+- **Evidence note:** The lab has been decommissioned. Its walkthrough screenshots document the historical setup; geolocation does not identify an attacker or prove compromise.
 
-**Project highlights:**
-- Performed credentialed and noncredentialed vulnerability scans.
-- Investigated identified vulnerabilities.
-- Documented Windows security configuration changes.
-- Explored vulnerability remediation and risk-reduction strategies.
+### GitHub workflow and technical documentation
 
-🔗 [View Vulnerability Management Project](https://github.com/GeneralJey/Vulnerability-Management-Nessus)
+**[Introduction to GitHub →](https://github.com/GeneralJey/introduction-to-github)**  
+A GitHub Skills course repository covering the basics of creating a branch, committing a file, and opening a pull request, with a profile README as the course artifact.
 
-### 🖥️ Active Directory — User Administration
+## Technical areas
 
-**Technologies:** Windows Server 2022, Active Directory, Windows 10
+- **Security:** Vulnerability assessment, remediation verification, SIEM workflows, Windows event analysis
+- **Identity & systems:** Windows Server, Active Directory, DNS, DHCP, PowerShell, file permissions
+- **Cloud & monitoring:** Microsoft Azure, Log Analytics, Microsoft Sentinel, IP data enrichment
+- **Platforms & tooling:** Nessus Essentials, VMware Workstation, Windows 10 and Windows Server 2022, GitHub
 
-Created a Windows Server lab environment to practice Active Directory administration and identity lifecycle management.
+## About
 
-**Project highlights:**
-- Navigated Active Directory Users and Computers.
-- Documented user account creation.
-- Practiced Windows domain administration.
-
-🔗 [View Active Directory Project](https://github.com/GeneralJey/Active-Directory-Adding-New-Users)
-
----
-
-## 🏠 Infrastructure & Network Security Home Lab
-
-I'm developing a security-focused home lab to practice enterprise-inspired infrastructure design, firewall administration, network segmentation, virtualization, and security monitoring.
-
-**Current lab technologies:**
-- Proxmox VE for virtual machines and Linux containers
-- OPNsense for firewall and network isolation exercises
-- AdGuard Home for DNS filtering
-- Home Assistant for smart-home infrastructure
-- Jellyfin for self-hosted media services
-
-**Planned enhancements:**
-- UniFi Cloud Gateway Max and managed switching
-- Segmented networks for personal, work, IoT, servers, and guests
-- Firewall policy validation and network security documentation
-- Wazuh SIEM for centralized security monitoring
-- Dedicated GitHub repositories documenting architecture and implementation
-
-*Projects will be published as configurations are completed, tested, and documented.*
+I hold a bachelor’s degree in Cybersecurity and Information Assurance from Western Governors University. These repositories document learning labs and their evidence, including limits where environments have been decommissioned or screenshots were not retained.
 
 ---
 
-## 📚 Education & Professional Development
-
-🎓 **Cybersecurity and Information Assurance** — Western Governors University
-
-**Certifications and training areas:**
-- Microsoft Azure fundamentals
-- Security operations and vulnerability management
-- Firewall administration and network security
-- Identity and access management
-- Penetration testing fundamentals
-
----
-
-## 🤝 Connect With Me
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/jermaine-faltine/)
-- 💻 [GitHub](https://github.com/GeneralJey)
-
----
-
-*Building secure systems. Solving complex problems. Continuously learning.*
+*Thanks for taking a look. Each project README contains its own walkthrough and supporting material.*
