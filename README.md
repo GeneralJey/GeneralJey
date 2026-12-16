@@ -52,6 +52,20 @@ A GitHub Skills course on creating a branch, committing a file, and opening a pu
 - **Monitoring:** Log Analytics, Microsoft Sentinel
 - **Systems and tooling:** Windows Server, Active Directory, PowerShell, Bash, DNS, DHCP, GitHub
 
+## Certifications
+
+- Microsoft Certified: Azure Fundamentals
+- AWS Certified Cloud Practitioner
+- CompTIA Security+
+- CompTIA Network+
+- CompTIA A+
+- CompTIA PenTest+
+- CompTIA Project+
+- (ISC)² SSCP
+- (ISC)² Certified in Cybersecurity (CC)
+- ITIL 4 Foundation
+- LPI Linux Essentials
+
 ## About
 
 I hold a bachelor’s degree in Cybersecurity and Information Assurance from Western Governors University.
