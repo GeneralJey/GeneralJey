@@ -24,7 +24,7 @@ A temporary Azure lab that transformed Windows authentication events into search
 
 ### Planned: Iron Blue Defender Azure labs
 
-[Iron Blue Defender](https://ironbluedefender.com) is a fictional enterprise I use as the setting for labs. Azure infrastructure labs in that setting are planned. They have not been published, and there are no repositories for them yet.
+Iron Blue Defender is an enterprise lab environment I use as the setting for labs. Azure infrastructure labs in that setting are planned. They have not been published, and there are no repositories for them yet.
 
 ## Portfolio at a glance
 
