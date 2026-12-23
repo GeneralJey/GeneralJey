@@ -10,6 +10,16 @@ I’m a Systems Engineer III working in Azure, identity, and infrastructure. I h
 
 ## Projects
 
+### Azure Enterprise Infrastructure Labs
+
+**[Azure Enterprise Infrastructure Labs →](https://github.com/GeneralJey/azure-enterprise-infrastructure-labs)**
+
+I documented Iron Blue Defender (`ironbluedefender.com`) enterprise Azure infrastructure, governance, and cost-management implementations.
+
+- Established the governed sandbox foundation `rg-ibd-platform-sandbox-01` with CAF naming and mandatory tagging.
+- Configured a subscription-scoped Cost Management budget with 50%/80%/100% actual-spend alerts.
+- Recorded each change with a ticket, architecture diagrams, Portal, Azure CLI, and PowerShell execution, validation evidence, and teardown runbooks.
+
 ### Microsoft Sentinel RDP monitoring lab
 
 **[Microsoft Sentinel RDP monitoring lab →](https://github.com/GeneralJey/Azure_Sentinel-)**
